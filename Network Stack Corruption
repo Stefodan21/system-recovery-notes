@@ -1,0 +1,61 @@
+WiFi Issue Documentation
+
+1. Problem Description
+
+Issue: Intermittent WiFi connectivity problems specific to PC after a power outage.
+
+Symptoms:
+
+Loss of WiFi connection following power restoration
+
+Difficulty reconnecting to campus WiFi
+
+Authentication delays and inconsistent IP assignment on the PC
+
+2. Initial Investigation
+
+Verified PC network adapter status and driver functionality.
+
+Checked Windows network settings and WiFi profiles.
+
+Confirmed no widespread network outage on campus.
+
+Tested connection with alternate devices to isolate issue to PC.
+
+3. Troubleshooting Steps on PC
+
+Restarted PC and network adapter.
+
+Disabled and re-enabled WiFi adapter.
+
+Removed and re-added   WiFi network profile.
+
+Flushed DNS and renewed IP address via command prompt.
+
+Checked for Windows updates and installed pending patches.
+
+Verified firewall and antivirus settings were not blocking connection.
+
+4. Resolution
+
+PC successfully reconnected to WiFi after network profile reset and IP renewal.
+
+No further disconnections observed post troubleshooting.
+
+5. Lessons Learned
+
+Power outages can cause network adapter or profile corruption on PCs.
+
+Manual network profile reset and IP renewal can resolve PC-specific WiFi issues.
+
+Regular updates and driver checks help maintain stable connectivity.
+
+6. Recommendations
+
+Create a PC-specific WiFi troubleshooting guide for power outage scenarios.
+
+Encourage users to reset network profiles and renew IP addresses if connectivity issues arise post-outage.
+
+Monitor PC network adapter health and update drivers regularly.
+
+Prepared by: Stefaan Davis Date: Nov 3, 2025
